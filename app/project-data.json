@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "name": "Customer Portal Refresh",
+      "owner": "Maya Chen",
+      "status": "In progress",
+      "recentActivity": "A new account settings design is ready for review.",
+      "priority": "High"
+    },
+    {
+      "name": "Analytics Foundation",
+      "owner": "Jordan Lee",
+      "status": "On track",
+      "recentActivity": "The event schema was approved by the data team.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Mobile Onboarding",
+      "owner": "Sam Rivera",
+      "status": "At risk",
+      "recentActivity": "Push notification testing is waiting on a device build.",
+      "priority": "High"
+    },
+    {
+      "name": "Design System",
+      "owner": "Alex Morgan",
+      "status": "Planning",
+      "recentActivity": "The component audit is scheduled for next week.",
+      "priority": "Low"
+    }
+  ]
+}
